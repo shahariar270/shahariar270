@@ -1,62 +1,96 @@
-# 👋 Hi, I'm Shahariar
+# Hi, I'm Shahariar 
 
-**Full-Stack Software Engineer**  
-*Building modern web applications with C#, ASP.NET Core, Next.js, TypeScript, and the MERN stack.*
+### Full-Stack Software Developer | Business Applications | AI Integration
 
----
+I build reliable web applications, custom business software, and practical AI-powered solutions.
 
-## 🙋‍♂️ About Me
+My focus is on solving real-world problems through thoughtful engineering, maintainable architecture, and user-centered development.
 
-I enjoy turning complex ideas into practical software. My work centers on designing scalable architectures, building reliable full-stack systems, and continuously improving development workflows through AI—without compromising engineering quality, code readability, or long-term maintainability.
+🌐 **Portfolio:** [https://shahariar.hisabox.pro/](https://shahariar.hisabox.pro/)
 
----
-
-## 🛠️ Tech Stack
-
-- **Languages:** TypeScript, C#, JavaScript (ES6+), HTML5, CSS3 / SASS
-- **Frontend:** Next.js, React 19, TypeScript, Vite, Redux Toolkit, React Router DOM, Formik & Yup, SASS / SCSS
-- **Backend:** C# / ASP.NET Core, Node.js, Express.js, RESTful APIs, JWT Authentication, Role-based Authorization
-- **Databases & Cloud:** MongoDB, PostgreSQL / SQL Server, Mongoose ODM, Cloudinary, Environment Management
-- **Tools & Workflow:** Git, GitHub, npm, ESLint, Postman, Vite
+💼 **LinkedIn:** [https://www.linkedin.com/in/shahariar270/](https://www.linkedin.com/in/shahariar270/)
 
 ---
 
-## 🏗️ Architecture & Coding Standards
+## What I Build
 
-My software design principles focus on scalability, maintainability, and clean code:
+- **Business Applications** — Custom dashboards, management systems, and SaaS applications.
+- **AI Integration** — Practical AI-powered features, intelligent workflows, and API integrations.
+- **Full-Stack Applications** — Modern frontend experiences and reliable backend systems.
+- **WordPress Solutions** — Custom functionality, plugin development, and PHP integrations.
+- **System Integration** — APIs, databases, and connected application workflows.
 
-- 📐 **Decoupled Architecture**: Modular client-server separation with strict layer isolation (`Controllers`, `Services`, `Models`, `Routes/Middlewares`).
-- ⚡ **Type-Safe Development**: Leveraging TypeScript on the frontend and strongly-typed C# / ASP.NET Core on the backend for compile-time safety and self-documenting code.
-- 🔄 **Predictable State Handling**: Centralized state management using Next.js & Redux Toolkit thunks with clean side-effect handling.
-- 🔍 **SEO & Performance**: Server-Side Rendering (SSR) & Static Site Generation (SSG) in Next.js, metadata optimization, Open Graph, and JSON-LD structured data.
-- 🛡️ **Security & Defensive Coding**: Robust DTO validation, input sanitization, JWT authorization, and protected route guards.
+## Technical Expertise
+
+**Frontend**
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Redux Toolkit
+- Tailwind CSS
+
+**Backend**
+
+- Node.js
+- Express.js
+- PHP
+- Laravel
+- ASP.NET Core
+
+**Database & APIs**
+
+- MongoDB
+- MySQL
+- REST APIs
+- Mongoose
+- Swagger / OpenAPI
+
+**WordPress**
+
+- WordPress Development
+- Plugin Development
+- PHP Integration
+
+**AI & Development Workflow**
+
+- LLM API Integration
+- AI-Assisted Development
+- Git & GitHub
+- Postman
+
+## Professional Experience
+
+**React Developer — Kodezen**
+
+December 2024 – Present
+
+Contributing to React-based product development, WordPress/PHP integrations, API implementation, feature development, and ongoing product improvements.
+
+Professional contributions include work related to GemCRM, Academy LMS, aBlocks, and storeEngine.
 
 ---
 
-## 📊 GitHub Stats
+## Engineering Principles
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahariar270&show_icons=true&theme=radical&count_private=true" alt="Shahariar's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahariar270&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shahariar270)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/shahariar270)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shahariar270)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/shahariar270)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/shahariar270)
+- Strong engineering fundamentals.
+- Maintainable and structured code.
+- Practical problem-solving.
+- Secure application development.
+- Thoughtful user experience.
+- Reliable API and system integration.
+- Responsible and practical AI adoption.
 
 ---
 
-### ✍️ Dev Quote
+## Let's Connect
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I'm interested in discussing custom software, business applications, full-stack development, and practical AI integration.
 
----
+🌐 [Portfolio](https://shahariar.hisabox.pro/)
 
-**Status:** Building with C#, ASP.NET Core & Next.js 🚀
+💼 [LinkedIn](https://www.linkedin.com/in/shahariar270/)
+
+💻 [GitHub](https://github.com/shahariar270)
+
